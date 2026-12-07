@@ -1,0 +1,493 @@
+
+/* VARIÁVEIS DE CORES */
+:root {
+    --marfim: #F3EBDD;
+    --pergaminho: #E5D5B8;
+    --vinho: #702D35;
+    --vinho-escuro: #492027;
+    --dourado: #B08A45;
+    --madeira: #30251F;
+    --verde: #394B39;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+p {
+    text-align: justify;
+}
+
+/* CABEÇALHO */
+
+header{
+    background-color: var(--vinho-escuro);
+    color: var(--marfim);
+    padding-bottom: 50px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#titulo-cabecalho {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+#titulo-cabecalho img{
+    width: 50px;
+    height: 50px;
+}
+
+h1 {
+    font-family: "MedievalSharp", cursive;
+    margin-bottom: 20px;
+    padding-top: 30px;
+    text-align: center;
+
+}
+
+#menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+#menu img{
+    width: 40px;
+    height: 40px;
+    margin-top: 20px;
+}
+
+nav {
+    padding-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--marfim);
+}
+
+nav a:hover{
+    color: var(--pergaminho);
+}
+
+body {
+    background-color: var(--marfim);
+    color: var(--madeira);
+    font-family: Georgia, serif;
+}
+
+.imagem{
+    width: 100%;
+    height: 240px;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: center;
+}
+
+h2, h3{
+    font-family: MedievalSharp, cursive;
+    text-align: center;
+}
+
+/* APRESENTAÇÃO DA FEIRA */
+
+#inicio {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 60px 40px;
+}
+
+#inicio>div {
+flex: 1;
+}
+
+#imagem-principal {
+    width: 100%;
+    height: 800px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+#inicio h2 {
+    padding-bottom: 20px;
+}
+
+
+#data {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+/* ATRAÇÕES */
+
+#titulo-atracoes{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+#titulo-atracoes img {
+
+width: 50px;
+height: 50px;
+
+}
+
+#atracoes h2 {
+    padding: 3px 40px;
+}
+
+.lista-atracoes {
+     display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        padding: 40px 40px;
+}
+
+#atracoes h3 {
+    padding-bottom: 10px;
+}
+
+#atracoes p {
+    padding-top: 10px;
+}
+
+#imagem-bobo {
+    object-position: center 20%;
+}
+
+.atividades {
+    background-color: var(--dourado);
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+
+
+.preco {
+    text-align: center;
+}
+
+/* GASTRONOMIA */
+
+#titulo-gastronomia{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+#titulo-gastronomia img{
+    width: 50px;
+    height: 50px;
+}
+
+
+#gastronomia h2 {
+    padding: 3px 40px;
+}
+
+
+.lista-gastronomia {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 40px;
+}
+
+#gastronomia h3 {
+    padding-bottom: 10px;
+}
+
+#gastronomia p {
+    padding-top: 10px;
+}
+
+#imagem-hidromel {
+    object-position: center 60%;
+}
+
+#imagem-sidra{
+    object-position: center 46%;
+}
+
+#imagem-pernil{
+    object-position: center 40%;
+}
+
+
+
+.comidas{
+    background-color: var(--vinho);
+    color: var(--marfim);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* COLECIONÁVEIS */
+
+
+#titulo-colecionaveis{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+#titulo-colecionaveis img{
+    width: 50px;
+    height: 50px;
+}
+
+#colecionaveis h2 {
+    padding: 3px 40px;
+}
+
+
+.lista-colecionaveis {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    padding: 40px 40px;
+}
+
+#colecionaveis h3 {
+    padding-bottom: 10px;
+}
+
+#colecionaveis p {
+    padding-top: 10px;
+}
+
+.itens{
+    background-color: var(--verde);
+    color: var(--marfim);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* FORMULÁRIO DE CONTATO */
+
+#contato h2 {
+    margin-bottom: 20px;
+}
+
+
+#contato form {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    margin: 0 auto;
+}
+
+#contato label{
+    margin-bottom: 5px;
+}
+
+#contato input,
+#contato select,
+#contato textarea {
+    margin-bottom: 15px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+#contador{
+    margin-bottom: 10px;
+}
+
+#contato button{
+
+background-color: var(--vinho);
+color: var(--marfim);
+width: 160px;
+height: 45px;
+border-radius: 20px;
+border: none;
+box-shadow: none;
+margin-bottom: 20px;
+cursor: pointer;
+}
+
+#contato button:hover{
+    color: var(--pergaminho);
+}
+
+#mensagem-resultado{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+
+footer{
+    text-align: center;
+    background-color: var(--vinho-escuro);
+    color: var(--marfim);
+    padding: 25px;
+}
+
+footer p:first-child{
+    text-align: center;
+}
+
+footer p:last-child {
+    font-size: 12px;
+    padding-top: 5px;
+    text-align: center;
+}
+
+/* RESPONSIVIDADE - TABLETS */
+
+@media (max-width: 768px) {
+
+    
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 20px;
+    }
+
+    
+    #inicio {
+        flex-direction: column;
+        padding: 40px 25px;
+    }
+
+    #imagem-principal {
+        height: 450px;
+    }
+
+    
+    .lista-atracoes {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px 25px;
+        gap: 20px;
+    }
+
+    
+    .lista-gastronomia,
+    .lista-colecionaveis {
+        padding: 30px 25px;
+        gap: 20px;
+    }
+
+
+    #contato form {
+        width: 100%;
+        max-width: 400px;
+        padding: 0 20px;
+    }
+
+    #contato input,
+    #contato select,
+    #contato textarea {
+        width: 100%;
+    }
+}
+
+/* RESPONSIVIDADE - CELULARES */
+
+@media (max-width: 480px) {
+
+    
+
+    #titulo-cabecalho {
+        gap: 10px;
+    }
+
+    #titulo-cabecalho img {
+        width: 40px;
+        height: 40px;
+    }
+
+    header {
+        padding-bottom: 25px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+        padding: 20px 15px 0;
+    }
+
+    nav {
+        gap: 15px;
+        padding: 15px;
+    }
+
+    
+    #inicio {
+        padding: 30px 20px;
+    }
+
+    
+    #atracoes h2,
+    #gastronomia h2,
+    #colecionaveis h2 {
+        padding: 3px 20px;
+    }
+
+    #titulo-gastronomia,
+    #titulo-colecionaveis {
+        gap: 10px;
+}
+
+    #titulo-gastronomia img,
+    #titulo-colecionaveis img {
+        width: 40px;
+        height: 40px;
+}
+
+    
+    .lista-atracoes,
+    .lista-gastronomia,
+    .lista-colecionaveis {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 25px 20px;
+    }
+
+    
+    .imagem {
+        height: 200px;
+    }
+
+    
+    #imagem-principal {
+        height: 280px;
+    }
+
+    
+    #contato form {
+        width: 100%;
+        padding: 0 20px;
+    }
+
+    #contato input,
+    #contato select,
+    #contato textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    
+    footer {
+        padding: 20px 15px;
+    }
+}
